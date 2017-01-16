@@ -1,4 +1,4 @@
-INGREDIENTS
+## INGREDIENTS
 4 tablespoons canola, vegetable, or other neutral oil, divided
 8 ounces shiitake mushrooms, stems removed and caps sliced
 Kosher salt
@@ -16,7 +16,7 @@ Kosher salt
 Nori (Japanese seaweed sheets), for serving
 Watercress or other tender leafy green, for serving
 
-DIRECTIONS
+## DIRECTIONS
 1.
 In a large saucepan or Dutch oven, heat 2 tablespoons oil over medium-high heat until shimmering. Add shiitake, season with salt, and cook, stirring occasionally, until mushrooms have released their water and are starting to brown all over, about 4 minutes. Transfer shiitake to a plate and keep warm.
 
