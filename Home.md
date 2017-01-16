@@ -1,7 +1,7 @@
 Welcome to the Cookbook wiki!
 
-[[ Easy Ramen ]]
-[[ Recipe ]]
-[[ Recipe ]]
-[[ Recipe ]]
-[[ Recipe ]]
+* [[ Easy Ramen ]]
+* [[ Recipe ]]
+* [[ Recipe ]]
+* [[ Recipe ]]
+* [[ Recipe ]]
