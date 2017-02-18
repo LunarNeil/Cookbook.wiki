@@ -6,6 +6,8 @@ Welcome to the Cookbook wiki!
 * [[Sugo Marinara]]
 * [[Sugo Amatriciana]]
 * [[Sugo Sardo]]
+* [[Sugo Estate]]
+
 * [[Tikka Masala]]
 * [[Salsa Mole]]
 * [[Salsa Verde]]
