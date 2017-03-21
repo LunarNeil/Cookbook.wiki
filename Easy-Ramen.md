@@ -10,7 +10,7 @@
 * 1 tablespoons miso
 * 1 tablespoons soy sauce
 * 2 servings of ramen noodles, or angel hair pasta with baking soda
-* 2 soft-boiled eggs, halved, for serving
+* 2 [[Soft Boiled Eggs]], halved, for serving
 * 1 jalapeno or chili powder (paste) for heat
 * 1 bunch scallions, bases thinly sliced, with long tops reserved
 * White or black sesame seeds, for serving
