@@ -17,5 +17,5 @@ Welcome to the Cookbook wiki!
 * [[General Tso Sauce]]
 * [[Szechuan Sauce]]
 
-* [[ Recipe ]]
+* [[Fluffy Waffles]]
 * [[ Recipe ]]
