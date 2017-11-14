@@ -14,7 +14,7 @@ Description
 * 2 tablespoons roughly chopped chipotles plus 2 tablespoons adobo sauce from one (7-ounce) can
 * 1/2 cup homemade chicken stock or low-sodium chicken broth
 * Kosher salt
-* **For Serving:** warm tortillas, tomatillo salsa, onion, cotija cheese, and lime wedges
+* _**For Serving:**_ warm tortillas, tomatillo salsa, onion, cotija cheese, and lime wedges
 
 ## DIRECTIONS
 
