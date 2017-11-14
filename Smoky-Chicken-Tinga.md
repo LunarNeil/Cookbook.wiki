@@ -4,7 +4,7 @@ This smoky, spicy, and earthy chicken tinga takes less work than the flavor woul
 
 While it is tempting to double the recipe, making a bigger batch will overflow the food processor and lead to a delicious but messy puddle on the kitchen floor. Instead of making twice as much, just make it twice as often, and pile the vegetables and cheese on top to round each dinner!
 
-## MAKE IT EASIER
+## SHORTCUTS
 1. You can make and save the tinga sauce ahead of time.
 1. Or mix prepared shredded chicken with a fresh sauce!
 1. Trader Joes has a great bag of frozen chicken thighs.
