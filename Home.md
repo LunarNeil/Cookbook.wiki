@@ -4,24 +4,39 @@ Here are the recipes we've tried and likes, with notes. Divided by day, as well 
 
 ## [[Soups -:- Sunday]]
 _Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
+* [[Chicken Chile Verde]]
+* [[Rooster Stew]]
+* [[Cozy Chicken Soup]]
+* [[Roasted Cauliflower Soup]]
+* [[Vegetable Stew]]
 
 ## [[Meatballs -:- Monday]]
 _From hamburgers to meatloaves and sausage patties, happy balls of seasoned meat make for a fun and fast Monday night dinner from the grill or out of the oven._
+* [[Turkey Meatloaf]]
+* [[American Meatballs]]
+* [[Stove-top Smashburger]]
 
 ## [[Tacos -:- Tuesday]]
 _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. Is there a better way to celebrate Taco Tuesday?_
+* [[Smoky Chicken Tinga]]
 
 ## [[Waffles -:- Wednesday]]
 _Maple and butter drenched waffles are good any time of the day, and there's no better backup meal for a tight schedule than a plate of fresh, fluffy waffles._
+* [[Fluffy Almond Flour Waffles]]
 
 ## [[Italian -:- Thursday]]
 _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
+* [[Cavolfiore Risotto]]
+* [[Uova in Purgatorio]]
+* [[Cozze Fra Diavolo]]
+* [[Zucchine Lasagna]]
 
 ## [[Stir Friday -:- Friday]]
 _Wow. That's actually better._
 
 ## [[Baked Eggs -:- Saturday]]
 _Bustling from morning until night, the Saturday rush requires a quick dinner if you're home in time at all. Put together a hearty baked egg dish and enjoy a few moments of calm._
+* [[Ramsay Broiler Frittata]]
 
 * [[ Easy Ramen ]]
 * [[Sugo Pomodoro]]
