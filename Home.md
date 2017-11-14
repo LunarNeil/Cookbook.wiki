@@ -38,6 +38,8 @@ _Wow. That's actually better._
 _Bustling from morning until night, the Saturday rush requires a quick dinner if you're home in time at all. Put together a hearty baked egg dish and enjoy a few moments of calm._
 * [[Ramsay Broiler Frittata]]
 
+
+## [[Everything Else]]
 * [[ Easy Ramen ]]
 * [[Sugo Pomodoro]]
 * [[Sugo Marinara]]
