@@ -3,33 +3,37 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 Here are the recipes we've tried and likes, with notes. Divided by day, as well as undivided below.
 
 ## [[Soups -:- Sunday]]
-_Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day for an easy meal of soup and salad._
+_Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
 
-## [[Waffles -:- Monday]]
-_Cozy and simple to assemble, comfort foods 
+## [[Meatballs -:- Monday]]
+_From hamburgers to meatloaves and sausage patties, happy balls of seasoned meat make for a fun and fast Monday night dinner from the grill or out of the oven._
 
 ## [[Tacos -:- Tuesday]]
-## [[ -:- Wednesday]]
+_Spicy and saucy shredded tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. Is there a better way to celebrate Taco Tuesday?_
+
+## [[Waffles -:- Wednesday]]
+_Maple and butter drenched waffles are good any time of the day, and there's no better backup meal for a tight schedule than a plate of fresh, fluffy waffles._
+
 ## [[Italian -:- Thursday]]
+_Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
+
 ## [[Stir Friday -:- Friday]]
+_Wow. That's actually better._
+
 ## [[Baked Eggs -:- Saturday]]
+_Bustling from morning until night, the Saturday rush requires a quick dinner if you're home in time at all. Put together a hearty baked egg dish and enjoy a few moments of calm._
 
 * [[ Easy Ramen ]]
-
 * [[Sugo Pomodoro]]
 * [[Sugo Marinara]]
 * [[Sugo Amatriciana]]
 * [[Sugo Sardo]]
 * [[Sugo Estate]]
-
 * [[Tikka Masala]]
-
 * [[Salsa Mole]]
 * [[Salsa Verde]]
 * [[Salsa Roja]]
-
 * [[General Tso Sauce]]
 * [[Szechuan Sauce]]
-
 * [[Fluffy Waffles]]
 * [[ Recipe ]]
