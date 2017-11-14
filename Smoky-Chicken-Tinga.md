@@ -3,7 +3,7 @@ _Description_
 Description
 
 ## INGREDIENTS
-* extra-virgin olive oil
+* Some extra-virgin olive oil
 * 1 1/2 pounds skin-on, bone-in chicken thighs
 * 1 cup medium diced white onion
 * 2 medium cloves garlic, smashed and peeled
