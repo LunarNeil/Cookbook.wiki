@@ -30,6 +30,8 @@ While it is tempting to double the recipe, making a bigger batch will overflow t
 
 1. Transfer sauce to the food processor and puree until smooth. Pour sauce back into pan, stir in chicken stock, and bring to a boil over medium heat. Nestle chicken thighs in sauce, reduce to a simmer, and cook until chicken is fully cooked. Transfer chicken to a plate and let sit until cool enough to handle. Remove sauce from heat.
 
+1. **Note:** Depending on your methods, the sauce may be a bit watery. Simply cook for longer and reduce the sauce until it resembles a thick gravy.
+
 1. Pull chicken meat into strips, discarding skin, any large pieces of fat, and bones. Stir chicken into sauce and cook over medium heat until warmed through, about 3 minutes. Remove from heat and season with salt to taste.
 
 1. Spoon chicken into warm tortillas and top with tomatillo salsa, onion, cilantro, and cotija cheese. Serve with lime wedges.
