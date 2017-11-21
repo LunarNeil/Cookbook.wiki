@@ -21,8 +21,9 @@ _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with ch
 * [[Smoky Chicken Tinga]]
 
 ## [[Waffles -:- Wednesday]]
-_Maple and butter drenched waffles are good any time of the day, and there's no better backup meal for a tight schedule than a plate of fresh, fluffy waffles._
+_Maple and butter drenched waffles are good any time of the day, but they aren't the only fluffy baked goods that make for a tasty meal or a special treat._
 * [[Fluffy Almond Flour Waffles]]
+* [[Classic Almond Flour Scones]]
 
 ## [[Italian -:- Thursday]]
 _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
