@@ -17,7 +17,7 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 * 4 oz cold butter, cut into small cubes
 * 8 oz heavy cream with half tsp of vanilla extract
 * one egg
-* **For Serving:** strawberry conserve and chantilly cream or clotted cream.
+* **For Serving:** strawberry conserve, chantilly cream, and powdered erythritol
 
 ## DIRECTIONS
 
@@ -35,4 +35,6 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 
 1. Pat out or gently roll out your dough until it forms a sheet about an inch thick. Take your biscuit cutter and begin cutting out your scones. Any cutter will do. Gently push together the remaining scraps of dough to continue cutting out scones. The last one might be a bit small or big, so just form it by hand.
 
-1. **Note** If you want a darker scone you can gently pat them with the remaining dribbles of cream, but I find it to be unnecessary.
+1. **Optional:** If you want a darker scone you can gently pat them with the remaining dribbles of cream, but I find it to be unnecessary.
+
+1. Allow the scones to cool. Slice them carefully, as they are tender, and butter both halves. Apply a dollop of jam to the bottom scone and top with a tall stack of whipped cream. Pop the top back on dust with powdered erythritol for an impressive tea-time treat.
