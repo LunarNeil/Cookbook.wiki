@@ -33,7 +33,7 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 
 1. Add your wet ingredients to your dry ingredients. Using an open hand, gently move around your ingredients until they just start to form a dough ball. Don't be too rough or over-mix your dough, as it will force out the air and make the scones overly dense. Bring the full ball together and transfer it to your work surface.
 
-1. Pat out or gently roll out your dough until it forms a sheet about an inch thick. Take your biscuit cutter and begin cutting out your scones. Any cutter will do. Gently push together the remaining scraps of dough to continue cutting out scones. The last one might be a bit small or big, so just form it by hand.
+1. Pat out or gently roll out your dough until it forms a sheet about an inch thick. Take your biscuit cutter and begin cutting out your scones, placing the cut scones onto the prepared baking sheet. Gently push together the remaining scraps of dough to continue cutting out scones. The last one might be a bit small or big, so just form it by hand.
 
 1. **Optional:** If you want a darker scone you can gently pat them with the remaining dribbles of cream, but I find it to be unnecessary.
 
