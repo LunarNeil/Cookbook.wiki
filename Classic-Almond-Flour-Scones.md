@@ -13,7 +13,7 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 * 1 tsp Baking Soda
 * 2 tsp Xanthum Gum or Guar Gum
 * 1/3 cup erythritol
-* 1/2 cup dried berries like black currants, optionally soaked in lemon juice or orange juice
+* 1/2 cup dried berries like black currants, optionally soaked in citrus juice
 * 4 oz cold butter, cut into small cubes
 * 8 oz heavy cream with half tsp of vanilla extract
 * one egg
@@ -29,8 +29,10 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 
 1. If you're using dried berries, like currants or sultanas, add them now and mix them around until combined.
 
-1. **Note:** Depending on your methods, the sauce may be a bit watery. Simply cook for longer and reduce the sauce until it resembles a thick gravy.
+1. In a separate bowl mix your cream, vanilla, and egg, and whisk all together.
 
-1. Pull chicken meat into strips, discarding skin, any large pieces of fat, and bones. Stir chicken into sauce and cook over medium heat until warmed through, about 3 minutes. Remove from heat and season with salt to taste.
+1. Add your wet ingredients to your dry ingredients. Using an open hand, gently move around your ingredients until they just start to form a dough ball. Don't be too rough or over-mix your dough, as it will force out the air and make the scones overly dense. Bring the full ball together and transfer it to your work surface.
 
-1. Spoon chicken into warm tortillas and top with tomatillo salsa, onion, cilantro, and cotija cheese. Serve with lime wedges.
+1. Pat out or gently roll out your dough until it forms a sheet about an inch thick. Take your biscuit cutter and begin cutting out your scones. Any cutter will do. Gently push together the remaining scraps of dough to continue cutting out scones. The last one might be a bit small or big, so just form it by hand.
+
+1. **Note** If you want a darker scone you can gently pat them with the remaining dribbles of cream, but I find it to be unnecessary.
