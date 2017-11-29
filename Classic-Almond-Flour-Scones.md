@@ -21,7 +21,7 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 
 ## DIRECTIONS
 
-1. Preheat your oven to 350 degrees and prepare a large baking sheet with parchment paper.
+1. **Preheat Oven** to 350 degrees and prepare a large baking sheet with parchment paper.
 
 1. Combine almond flour, coconut flour, baking powder, baking soda, erythritol, and gum in a large mixing bowl. Stir and toss until dry ingredients are well combined.
 
