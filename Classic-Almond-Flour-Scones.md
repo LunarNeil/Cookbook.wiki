@@ -13,9 +13,9 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 * 1 tsp Baking Soda
 * 2 tsp Xanthum Gum or Guar Gum
 * 1/3 cup erythritol
-* 1/2 cup dried berries like black currants, optionally soaked in citrus juice
 * 4 oz cold butter, cut into small cubes
-* 8 oz heavy cream with half tsp of vanilla extract
+* 1/2 cup dried berries like black currants, optionally soaked in citrus juice
+* 8 oz heavy cream with half tsp of vanilla extract added
 * one egg
 * **For Serving:** strawberry conserve, chantilly cream, and powdered erythritol
 
