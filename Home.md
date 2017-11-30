@@ -12,9 +12,9 @@ _Filling soups and stews form the base of hot lunches and stretch dinner entrees
 
 ## [[Meatballs -:- Monday]]
 _From hamburgers to meatloaves and sausage patties, happy balls of seasoned meat make for a fun and fast Monday night dinner from the grill or out of the oven._
+* [[Stove-top Smashburger]]
 * [[Turkey Meatloaf]]
 * [[American Meatballs]]
-* [[Stove-top Smashburger]]
 
 ## [[Tacos -:- Tuesday]]
 _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. Is there a better way to celebrate Taco Tuesday?_
