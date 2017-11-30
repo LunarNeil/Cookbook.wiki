@@ -14,7 +14,7 @@ Unlike most burger recipes, this one asks you to toughen up your meat a little w
 
 ## DIRECTIONS
 
-1. **Prepare** burger bun by laying toppings on bottom half of bun. Have it nearby and ready for when your burger is cooked.
+1. **Prepare** burger bun by laying toppings on bottom half of bun. Have it nearby and ready for when your burger is cooked because these burgers cook fast.
 
 1. Preheat a large stainless steel saute pan or skillet over high heat for 2 minutes. Place balls of meat in pan and smash down with a stiff metal spatula or bacon press. Smashed patties should be slightly wider than burger bun. Putting a little water on your smasher can help it avoid sticking.
 
