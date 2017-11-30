@@ -37,7 +37,7 @@ _Wow. That's actually better._
 
 ## [[Baked Eggs -:- Saturday]]
 _Bustling from morning until night, the Saturday rush requires a quick dinner if you're home in time at all. Put together a hearty baked egg dish and enjoy a few moments of calm._
-* [[Ramsay Broiler Frittata]]
+* [[Oven Finished Frittata]]
 
 
 ## [[Everything Else]]
