@@ -26,7 +26,7 @@ You will need an oven-safe pan. I prefer non-stick but many like cast iron.
 
 1. Sautee mushrooms, peppers, and onions in your oven-safe pan until tender.
 
-1. Add baby spinach to your pan and stir until the leaves have just wilted, which should be just a moment.
+1. Add baby spinach to your pan and stir until the leaves have just wilted.
 
 1. Add half your cheese to the pan. If using fresh mozzarella, tear or twist the cheese into the pan and let it begin to melt. If using shredded, shake it atop the vegetables and stir slightly.
 
