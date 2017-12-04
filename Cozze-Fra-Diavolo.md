@@ -3,7 +3,8 @@ _**Source:** http://www.seriouseats.com/recipes/2013/09/ben-sargent-mussels-fra-
 Seafood with "Devil Monk" sauce is a popular way to cook shellfish, lobsters, and shrimps in spicy tomato and served with or without pasta at all. It is tasty, fun, and cheap, as well as quick. Best of all, this is the kind of meal that scales well between an intimate dinner for two and a boisterous dinner party.
 
 ## SHORTCUTS
-1. You can skip all the extra ingredients and just poach eggs in tomatoes for a fast dinner.
+1. Add wine and spice to a jar of home-made sauce to speed this up
+1. Or just cook your mussels to a can of tomato and skip the rest
 
 ## INGREDIENTS
 * **Omitted:** 2 large heads garlic, roasted and pureed
@@ -14,7 +15,7 @@ Seafood with "Devil Monk" sauce is a popular way to cook shellfish, lobsters, an
 * 3/4 cup dry white wine
 * 4 pounds mussels, scrubbed
 * 1/2 cup chopped fresh basil or flat-leaf parsley
-* **For Serving:** pungent cheese of your choice
+* **For Serving:** pungent cheese of your choice, spaghetti squash pasta
 
 ## DIRECTIONS
 
