@@ -7,11 +7,10 @@ Seafood with "Devil Monk" sauce is a popular way to cook shellfish, lobsters, an
 1. Or just cook your mussels to a can of tomato and skip the rest
 
 ## INGREDIENTS
-* **Omitted:** 2 large heads garlic, roasted and pureed
-* Salt and freshly ground black pepper
 * 1 onion, diced
 * 1 tsp chile flakes or a whole dried red chilies
 * 1 jar of whole tomatoes
+* **Omitted:** 2 large heads garlic, roasted and pureed
 * 3/4 cup dry white wine
 * 4 pounds mussels, scrubbed
 * 1/2 cup chopped fresh basil or flat-leaf parsley
