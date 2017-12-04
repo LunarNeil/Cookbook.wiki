@@ -35,6 +35,6 @@ Warm tea and buttery scones filled high with whipped cream and just a smear of s
 
 1. Pat out or gently roll out your dough until it forms a sheet about an inch thick. Take your biscuit cutter and begin cutting out your scones, placing the cut scones onto the prepared baking sheet. Gently push together the remaining scraps of dough to continue cutting out scones. The last one might be a bit small or big, so just form it by hand.
 
-1. Bake the scones on the center rack for 15 minutes, then rotate the pan and bake for another 15 minutes. Keep an eye on them so that they don't burn, and if you think they need to cook for longer just let them stay in the oven until the tops are firm to the touch.
+1. Bake the scones on the center rack for 15 minutes. If scones feel too tender to the touch, rotate pan and bake for another 5-10 minutes.
 
 1. Allow the scones to cool. Slice them carefully, as they are tender, and butter both halves. Apply a dollop of jam to the bottom scone and top with a tall stack of whipped cream. Pop the top back on dust with powdered erythritol for an impressive tea-time treat.
