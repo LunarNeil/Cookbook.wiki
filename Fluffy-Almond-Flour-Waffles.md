@@ -10,6 +10,7 @@ While it is tempting to double the recipe, making a bigger batch will overflow t
 1. Trader Joes has a great bag of frozen chicken thighs.
 
 ## INGREDIENTS
+* 1 cup milk
 * 1 cup almond flour sifted
 * 1/2 cup softened or whipped cream cheese
 * 1/2 Tablespoon baking powder
