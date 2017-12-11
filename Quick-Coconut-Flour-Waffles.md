@@ -1,4 +1,4 @@
-_**Source:** http://www.seriouseats.com/recipes/2014/04/chicken-tinga-tacos-recipe.html_
+_**Source:** http://www.sandraseasycooking.com/2015/05/belgian-waffles-with-coconut-flour.html_
 
 I haven't tried this yet. Let's see how it goes next time.
 
