@@ -23,6 +23,7 @@ _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with ch
 ## [[Waffles -:- Wednesday]]
 _Maple and butter drenched waffles are good any time of the day, but they aren't the only fluffy baked goods that make for a tasty meal or a special treat._
 * [[Fluffy Almond Flour Waffles]]
+* [[Quick Coconut Flour Waffles]]
 * [[Classic Almond Flour Scones]]
 
 ## [[Italian -:- Thursday]]
