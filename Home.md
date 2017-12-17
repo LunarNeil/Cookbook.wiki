@@ -6,7 +6,7 @@ Here are the recipes we've tried and likes, with notes. Divided by day, as well 
 _Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
 * [[Chicken Chile Verde]]
 * [[Rooster Stew]]
-* [[Cozy Chicken Soup]]
+* [[Classic Chicken Soup]]
 * [[Roasted Cauliflower Soup]]
 * [[Vegetable Stew]]
 
