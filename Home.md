@@ -4,7 +4,6 @@ Here are the recipes we've tried and likes, with notes. Divided by day, as well 
 
 ## [[Sunday -:- Roast Chicken]]
 _Sunday is thought of as a day of rest, but in reality it's a busy day of prepping for the week to come. Put together a hearty baked egg dish, side salad, and tea to recapture a few moments of calm._
-
 * [[Stove-top Smashburger]]
 * [[Turkey Meatloaf]]
 * [[American Meatballs]]
@@ -15,6 +14,11 @@ _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food o
 * [[Uova in Purgatorio]]
 * [[Cozze Fra Diavolo]]
 * [[Zucchine Lasagna]]
+* [[Sugo Pomodoro]]
+* [[Sugo Marinara]]
+* [[Sugo Amatriciana]]
+* [[Sugo Sardo]]
+* [[Sugo Estate]]
 
 ## [[Tuesday -:- Soups and Salads and Sandwiches]]
 _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. Is there a better way to celebrate Taco Tuesday?_
@@ -25,37 +29,28 @@ _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with ch
 * [[Rooster Stew]]
 * [[Vegetable Stew]]
 * [[Smoky Chicken Tinga]]
+* [[Salsa Verde]]
+* [[Salsa Roja]]
 
 ## [[Wednesday -:- Dinner with Nonna]]
 _Maple and butter drenched waffles are good any time of the day, but they aren't the only fluffy baked goods that make for a tasty meal or a special treat._
-* [[Fluffy Almond Flour Waffles]]
-* [[Quick Coconut Flour Waffles]]
-* [[Classic Almond Flour Scones]]
 
 ## [[Thursday -:- Pizza or Hand Pies]]
 _Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
+* [[Fathead Pizza]]
+* [[Fluffy Almond Flour Waffles]]
+* [[Quick Coconut Flour Waffles]]
+* [[Classic Almond Flour Scones]]
 
 ## [[Friday -:- Dinner with Grandma]]
 _Wow. That's actually better._
 
 ## [[Saturday -:- Baked Eggs]]
-
 * [[Oven Finished Frittata]]
-
 
 ## [[Everything Else]]
 * [[ Easy Ramen ]]
-* [[Sugo Pomodoro]]
-* [[Sugo Marinara]]
-* [[Sugo Amatriciana]]
-* [[Sugo Sardo]]
-* [[Sugo Estate]]
-* [[Tikka Masala]]
-* [[Salsa Mole]]
-* [[Salsa Verde]]
-* [[Salsa Roja]]
 * [[General Tso Sauce]]
 * [[Szechuan Sauce]]
 * [[Fluffy Waffles]]
 * [[ Recipe ]]
-* [[Fathead Pizza]]
