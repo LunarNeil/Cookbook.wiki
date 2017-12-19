@@ -2,8 +2,8 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day, as well as undivided below.
 
-## [[Sunday -:- Soups]]
-_Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
+## [[Sunday -:- Baked Eggs]]
+_Sunday is thought of as a day of rest, but in reality it's a busy day of prepping for the week to come. Put together a hearty baked egg dish, side salad, and tea to recapture a few moments of calm._
 * [[Chicken Chile Verde]]
 * [[Pressure Cooker Chicken Stock]]
 * [[Classic Chicken Soup]]
@@ -28,6 +28,8 @@ _Maple and butter drenched waffles are good any time of the day, but they aren't
 * [[Classic Almond Flour Scones]]
 
 ## [[Thursday -:- ]]
+_Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
+
 _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
 * [[Cavolfiore Risotto]]
 * [[Uova in Purgatorio]]
@@ -38,7 +40,7 @@ _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food o
 _Wow. That's actually better._
 
 ## [[Saturday -:- ]]
-_Bustling from morning until night, the Saturday rush requires a quick dinner if you're home in time at all. Put together a hearty baked egg dish and enjoy a few moments of calm._
+
 * [[Oven Finished Frittata]]
 
 
