@@ -2,14 +2,8 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day, as well as undivided below.
 
-## [[Sunday -:- Roast Chicken]]
-_Sunday is thought of as a day of rest, but in reality it's a busy day of prepping for the week to come. Put together a hearty baked egg dish, side salad, and tea to recapture a few moments of calm._
-* [[Stove-top Smashburger]]
-* [[Turkey Meatloaf]]
-* [[American Meatballs]]
-
-## [[Monday -:- Italian Comforts]]
-_Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
+## [[Sunday -:- Italian Comforts]]
+_Sunday is thought of as a day of rest, but in reality it's a busy day of prepping for the week to come. Simplify with some soups, salads, and sandwiches made from the bits you have around._
 * [[Cavolfiore Risotto]]
 * [[Uova in Purgatorio]]
 * [[Cozze Fra Diavolo]]
@@ -19,6 +13,10 @@ _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food o
 * [[Sugo Amatriciana]]
 * [[Sugo Sardo]]
 * [[Sugo Estate]]
+
+## [[Monday -:- Baked Eggs]]
+_Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
+* [[Oven Finished Frittata]]
 
 ## [[Tuesday -:- Soups and Salads and Sandwiches]]
 _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. Is there a better way to celebrate Taco Tuesday?_
@@ -45,8 +43,12 @@ _Filling soups and stews form the base of hot lunches and stretch dinner entrees
 ## [[Friday -:- Dinner with Grandma]]
 _Wow. That's actually better._
 
-## [[Saturday -:- Baked Eggs]]
-* [[Oven Finished Frittata]]
+## [[Saturday -:- Roasted Chicken]]
+_Carve out some calm with a dinner of roasted store-bought rotisserie chickens. Save leftovers for sandwiches and keep the other bits for making hearty chicken stock._
+* [[Stove-top Smashburger]]
+* [[Turkey Meatloaf]]
+* [[American Meatballs]]
+
 
 ## [[Everything Else]]
 * [[ Easy Ramen ]]
