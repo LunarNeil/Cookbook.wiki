@@ -11,6 +11,7 @@ This pizza bears a strong resemblance to the Home Run Inn style of pizza, which 
 * 2 cups finely grated, part-skim mozzarella cheese
 * 2 oz cream cheese, cubed
 * 1 cup super fine almond flour
+* **Optional:** 1 teaspoon ground herbs or flax meal
 * 1 teaspoon xanthan gum
 * 1 Tablespoon baking powder
 * 1 egg, beaten
@@ -24,14 +25,4 @@ This pizza bears a strong resemblance to the Home Run Inn style of pizza, which 
 
 1. Remove container and add the rest of the ingredients, stirring to combine all and form a gooey cheese dough. Transfer dough ball to parchment covered work surface and using second sheet, press pizza to desired shape. Leave a thick crust around the edge to encourage a neapolitan shape.
 
-1. Dust pizza peel with coconut flour or almond flour 
-
-1. In a separate bowl mix your cream, vanilla, and egg, and whisk all together.
-
-1. Add your wet ingredients to your dry ingredients. Using an open hand, gently move around your ingredients until they just start to form a dough ball. Don't be too rough or over-mix your dough, as it will force out the air and make the scones overly dense. Bring the full ball together and transfer it to your work surface.
-
-1. Pat out or gently roll out your dough until it forms a sheet about an inch thick. Take your biscuit cutter and begin cutting out your scones, placing the cut scones onto the prepared baking sheet. Gently push together the remaining scraps of dough to continue cutting out scones. The last one might be a bit small or big, so just form it by hand.
-
-1. Bake the scones on the center rack for 15 minutes. If scones feel too tender to the touch, rotate pan and bake for another 5-10 minutes.
-
-1. Allow the scones to cool. Slice them carefully, as they are tender, and butter both halves. Apply a dollop of jam to the bottom scone and top with a tall stack of whipped cream. Pop the top back on dust with powdered erythritol for an impressive tea-time treat.
+1. Dust pizza peel with coconut flour or almond flour. Transfer pizza to peel, cover with toppings, then transfer to oven and cook for 10 minutes.
