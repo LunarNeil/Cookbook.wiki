@@ -11,7 +11,7 @@ If you plan to use the remains of a rotisserie chicken to make this soup then ma
 1. Save the bits of a rotisserie chicken for making soup and stock out of.
 
 ## INGREDIENTS
-* 8 cups (2 quarts) [[Pressure Cooker Chicken Stock]]
+* 6 cups [[Pressure Cooker Chicken Stock]]
 * 2 lb cooked chicken meat, or more to taste
 * 4 carrots, peeled and sliced into medium coins
 * 3 celery stalks, sliced diagonally
