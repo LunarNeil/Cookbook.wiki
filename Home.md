@@ -2,7 +2,7 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day, as well as undivided below.
 
-## [[Sunday -:- Italian Comforts]]
+## [[Sunday -:- Dinner with Grandma]]
 _Sunday is thought of as a day of rest, but in reality it's a busy day of prepping for the week to come. Simplify with some soups, salads, and sandwiches made from the bits you have around._
 * [[Cavolfiore Risotto]]
 * [[Uova in Purgatorio]]
@@ -30,17 +30,17 @@ _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with ch
 * [[Salsa Verde]]
 * [[Salsa Roja]]
 
-## [[Wednesday -:- Dinner with Nonna]]
+## [[Wednesday -:- Italian Comforts]]
 _Maple and butter drenched waffles are good any time of the day, but they aren't the only fluffy baked goods that make for a tasty meal or a special treat._
 
-## [[Thursday -:- Pizza or Hand Pies]]
+## [[Thursday -:- Dinner with Nonna]]
 _Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
 * [[Fathead Pizza]]
 * [[Fluffy Almond Flour Waffles]]
 * [[Quick Coconut Flour Waffles]]
 * [[Classic Almond Flour Scones]]
 
-## [[Friday -:- Dinner with Grandma]]
+## [[Friday -:- Pizza or Hand Pies]]
 _Wow. That's actually better._
 
 ## [[Saturday -:- Roasted Chicken]]
