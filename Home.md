@@ -57,12 +57,3 @@ _Carve out some calm with a dinner of roasted store-bought rotisserie chickens. 
 * [[Fluffy Waffles]]
 * [[Grandma's Oatmeal Bread]]
 * [[ Recipe ]]
-
-
-Neil Wickman
-Grandma's Oatmeal Bread 3 cups boiling water 2 1/4 cups oatmeal 3 teaspoon salt 4 1/2 tablespoon light brown sugar 3 tablespoon shortening 1 1/2 packets yeast 5 1/2 to 6 cups flour
-3y
-
-Neil Wickman
-Neil Wickman
-In a large bowl combine oatmeal, salt, sugar and shortening. Pour boiling water over all. Cool to lukewarm. Combine yeast and 1/2 cup very warm water, around the temperature of warm bath water and not scalding. Add to lukewarm oatmeal mixture. Add flour, one cup at a time. This is when you may want a mixer. Let rise under cloth until doubled, and then punch down. Divide into two large loaves. Let rise again. Bake at 375 for 10 minutes, then reduce to 350 for another 35 to 40 minutes.
