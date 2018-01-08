@@ -14,7 +14,7 @@ _Sunday is thought of as a day of rest, but in reality it's a busy day of preppi
 * [[Sugo Sardo]]
 * [[Sugo Estate]]
 
-## [[Monday -:- Baked Eggs]]
+## [[Monday -:- Soup]]
 _Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
 * [[Oven Finished Frittata]]
 
