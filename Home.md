@@ -30,10 +30,10 @@ _Spicy and saucy shredded tacos piled into low-carb tortillas and topped with ch
 * [[Salsa Verde]]
 * [[Salsa Roja]]
 
-## [[Wednesday -:- Soup]]
+## [[Wednesday -:- Risotto]]
 _Maple and butter drenched waffles are good any time of the day, but they aren't the only fluffy baked goods that make for a tasty meal or a special treat._
 
-## [[Thursday -:- Italian Comforts]] & Dinner with Nonna
+## [[Thursday -:- Breakfast Quiche]] & Dinner with Nonna
 _Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
 * [[Fathead Pizza]]
 * [[Fluffy Almond Flour Waffles]]
