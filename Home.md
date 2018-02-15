@@ -58,4 +58,3 @@ _Carve out some calm with a dinner of roasted store-bought rotisserie chickens. 
 * [[Szechuan Sauce]]
 * [[Fluffy Waffles]]
 * [[Grandma's Oatmeal Bread]]
-* [[ Recipe ]]
