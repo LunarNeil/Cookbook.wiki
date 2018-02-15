@@ -2,26 +2,26 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day, as well as undivided below.
 
-## [[Sunday -:- Rotisserie Chicken]] & Brunch with Grandma
-_Sunday is thought of as a day of rest, but in reality it's a busy day of prepping for the week to come. Simplify with some soups, salads, and sandwiches made from the bits you have around._
+## [[Sunday -:- Fried Chicken]] & Brunch with Grandma
+_Sunday is a day of resting and feasting before returning to your daily labors. Fried chicken is an easy indulgence that pairs well with all kinds of vegetables and yields tasty leftovers, if there's any left over! Defrost your chicken by leaving it to marinade all day while brunching with Grandma, running errands, or attending plays in the city._
 
-## [[Monday -:- Soup]]
-_Enjoying the flavors of Italy without the carbs makes Thursday a comfort food occasion. Red Sauces and Risotto make this crunch day cozy instead._
+## [[Monday -:- Charcuterie and Cheese]]
+_Take the work out of the work week with an easy, attractive, and tasty Cheese and Meat board paired with fruit and wine. Serve with leftover soup, fresh salad, bread, or all three, to create a "Do It Yourself" dinner that still feels indulgent for everyone. Oils, sauces, and nuts or sweets give the meal added flair, and using up leftovers is certainly encouraged!_
 
 ## [[Tuesday -:- Taco Tuesday]]
-_Spicy and saucy shredded tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. Is there a better way to celebrate Taco Tuesday?_
+_Spicy and saucy shredded chicken tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. If you want to go all out you can make a chicken tinga from whole chicken and fresh ingredients, but pulling apart a store-bought rotisserie chicken and tossing it with a Frontera Barbacoa packet is almost as good! Is there a better way to celebrate Taco Tuesday?_
 
-## [[Wednesday -:- Risotto]]
-_Maple and butter drenched waffles are good any time of the day, but they aren't the only fluffy baked goods that make for a tasty meal or a special treat._
+## [[Wednesday -:- Pizza and Prep]]
+_Pizza is a delicious treat that needs very little time and no fresh ingredients, which makes it perfect for a mid-week meal. Start the family off with some antipasti and use the extra time to prepare food for the week to come: make stock from chicken bones, form hand pies from dough and leftovers, that kind of thing. Whip up some Caesar dressing as well and serve your pizza with a great side salad and some wine._
 
-## [[Thursday -:- Breakfast Quiche]] & Dinner with Nonna
-_Filling soups and stews form the base of hot lunches and stretch dinner entrees for the week to come. Sunday is a great day to put together a slow-cooking meal of soup and salad._
+## [[Thursday -:- Takeout Thursday]] & Dinner with Nonna
+_Dinner with Nonna is a tradition, but if scheduling gets in the way, takeout is the way to go! Not the cheapest, not the healthiest, not even the best dinner... but certainly one of the easiest things you can do, and not a bad way to try something you're not sure you'd like. Pay the time forward by chopping some chicken into a marinade for tomorrow._
 
 ## [[Friday -:- Stir Friday]]
-_Wow. That's actually better._
+_Stir Fry is probably the most interesting way to eat a giant pile of vegetables, and one of the easiest and healthiest as well. Making a simple chicken 'Ding' of random chopped vegetables and peanuts yields an exciting dinner with tons of room for variation. Lots of leftovers too, if you're lucky. Stir Fry should be fast, but all that chopping and assembly can get labor intensive. Save time and sanity by prepping your chicken the night before._
 
-## [[Saturday -:- Pizza]]
-_Carve out some calm with a dinner of roasted store-bought rotisserie chickens. Save leftovers for sandwiches and keep the other bits for making hearty chicken stock._
+## [[Saturday -:- Soup and Sandwich]]
+_There are so many ways to turn soup into a meal, but the classic pairing is a warming bowl and a crunchy, satisfying sandwich. The combinations are endless! Chicken Noodle and Grilled Cheese, Chili and Smashburgers, Minestrone and Chicken Caesar Salad Panini. This is even easier if the stock was prepared ahead of time and the soup assembled, cooked, and cool enough to eat by the time you're making the sandwiches. You could even make the soup ready days ahead and it'd be just as good, or better, than doing it all same day._
 
 ### [[Italian Recipes]]
 * [[Cavolfiore Risotto]]
