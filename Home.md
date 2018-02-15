@@ -23,6 +23,7 @@ _Wow. That's actually better._
 ## [[Saturday -:- Pizza]]
 _Carve out some calm with a dinner of roasted store-bought rotisserie chickens. Save leftovers for sandwiches and keep the other bits for making hearty chicken stock._
 
+### [[Italian Recipes]]
 * [[Cavolfiore Risotto]]
 * [[Uova in Purgatorio]]
 * [[Cozze Fra Diavolo]]
@@ -33,6 +34,7 @@ _Carve out some calm with a dinner of roasted store-bought rotisserie chickens. 
 * [[Sugo Sardo]]
 * [[Sugo Estate]]
 
+### [[Soup and Stew Recipes]]
 * [[Chicken Chile Verde]]
 * [[Pressure Cooker Chicken Stock]]
 * [[Classic Chicken Soup]]
@@ -43,16 +45,19 @@ _Carve out some calm with a dinner of roasted store-bought rotisserie chickens. 
 * [[Salsa Verde]]
 * [[Salsa Roja]]
 
+### [[Dough Recipes]]
 * [[Oven Finished Frittata]]
 * [[Fluffy Almond Flour Waffles]]
 * [[Quick Coconut Flour Waffles]]
 * [[Classic Almond Flour Scones]]
 
+### [[American Recipes]]
 * [[Fathead Pizza]]
 * [[Stove-top Smashburger]]
 * [[Turkey Meatloaf]]
 * [[American Meatballs]]
 
+### [[Other Recipes]]
 * [[ Easy Ramen ]]
 * [[General Tso Sauce]]
 * [[Szechuan Sauce]]
