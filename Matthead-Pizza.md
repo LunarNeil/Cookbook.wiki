@@ -25,8 +25,6 @@ This pizza bears a strong resemblance to the Home Run Inn style of pizza, which 
 
 1. Roll to combine and form a gooey cheese dough. Transfer dough ball to parchment covered work surface and press pizza to desired shape.
 
-1. Dust pizza peel with almond or coconut flour. Transfer pizza to peel and toss to oven and cook for 5 minutes. Flip and cook another 5.
+1. Dust pizza peel with almond or coconut flour. Transfer pizza to peel and toss to oven and cook for 5 minutes. Flip and cook another 5. Remove pizza and dress with toppings. Return to pizza for a final 5 minutes.
 
-1. Remove pizza and dress with toppings. Return to pizza for a final 5 minutes.
-
-1. Let pizza cool up to 10 minutes, which will cause the crust to firm up. Slice and serve!
+1. Let pizza cool up to 10 minutes, which will cause the crust to firm up. Slice and serve.
