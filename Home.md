@@ -3,18 +3,22 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 Here are the recipes we've tried and likes, with notes. Divided by day and big chore, as well as undivided below.
 
 ## [[Sunday -:- Cozy Comforts Stew]]
+Suggested Dinners: Chicken Stew, Gumbo, 
 ### Big Chore: Bed Sheets and Laundry
 _Sunday is a day of resting and feasting before returning to your daily labors. There are so many ways to turn soup into a meal, but the classic pairing is a warming bowl and a crunchy, satisfying sandwich. The combinations are endless! Chicken Noodle and Grilled Cheese, Chili and Smashburgers, Minestrone and Chicken Caesar Salad Panini. This is even easier if the stock was prepared ahead of time and the soup assembled, cooked, and cool enough to eat by the time you're making the sandwiches. You could even make the soup ready days ahead and it'd be just as good, or better, than doing it all same day._
 
 ## [[Monday -:- Roast, Grill, Bake, or Broil]]
+Suggested Dinners: Roast Chicken, Sausages, Hotdogs, Burgers
 ### Big Chore: Bathroom Scrub Down
 _Needs Editing: Fried chicken is an easy indulgence that pairs well with all kinds of vegetables and yields tasty leftovers, if there's any left over! Defrost your chicken by leaving it to marinade all day while brunching with Grandma, running errands, or attending plays in the city._
 
 ## [[Tuesday -:- Tortillas and Shredded Tacos Tuesday]]
+Suggested Dinners: Chicken Tinga, Enchiladas
 ### Big Chore: Sweep Off Surfaces
 _Spicy and saucy shredded chicken tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. If you want to go all out you can make a chicken tinga from whole chicken and fresh ingredients, but pulling apart a store-bought rotisserie chicken and tossing it with a Frontera Barbacoa packet is almost as good! Is there a better way to celebrate Taco Tuesday?_
 
 ## [[Wednesday -:- Homemade Pizza or Hand Pies]]
+Suggested Dinners: Pizza, 
 ### Big Chore: Fix Up Floors
 _Pizza is a delicious treat that needs very little time and no fresh ingredients, which makes it perfect for a mid-week meal. Start the family off with some antipasti and use the extra time to prepare food for the week to come: make stock from chicken bones, form hand pies from dough and leftovers, that kind of thing. Whip up some Caesar dressing as well and serve your pizza with a great side salad and some wine._
 
