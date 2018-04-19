@@ -3,8 +3,8 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 Here are the recipes we've tried and likes, with notes. Divided by day and big chore, as well as undivided below.
 
 ## [[Sunday -:- Cozy Comforts Stew]]
-Suggested Dinners: Chicken Stew, Gumbo, 
 ### Big Chore: Bed Sheets and Laundry
+* Suggested Dinners: Chicken Stew, Gumbo
 _Sunday is a day of resting and feasting before returning to your daily labors. There are so many ways to turn soup into a meal, but the classic pairing is a warming bowl and a crunchy, satisfying sandwich. The combinations are endless! Chicken Noodle and Grilled Cheese, Chili and Smashburgers, Minestrone and Chicken Caesar Salad Panini. This is even easier if the stock was prepared ahead of time and the soup assembled, cooked, and cool enough to eat by the time you're making the sandwiches. You could even make the soup ready days ahead and it'd be just as good, or better, than doing it all same day._
 
 ## [[Monday -:- Roast, Grill, Bake, or Broil]]
