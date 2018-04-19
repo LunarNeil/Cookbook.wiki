@@ -34,7 +34,7 @@ _Dinner with Nonna is a tradition, but if scheduling gets in the way, takeout is
 
 ## [[Friday -:- Leftovers and Charcuterie and Cheese]]
 * **Big Chore of the Day:** Clean Up the Kitchen Appliances
-### Suggested Dinners: Cheese Plate with Smoked Sausage, Fresh Berries, and Avocado
+### Suggested Dinners: Cheese Plate with Smoked Sausage and Fresh Berries
 
 _Take the work out of the work week with an easy, attractive, and tasty Cheese and Meat board paired with fruit and wine. Serve with leftovers of all kinds, like cups soup, taco twists, pizza bites, tossed salad, or all of them, to create a "Do It Yourself" dinner that still feels indulgent for everyone. Oils, sauces, and nuts or sweets give the meal added flair, and using up leftovers is certainly encouraged!_
 
