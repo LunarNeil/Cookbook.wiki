@@ -11,29 +11,37 @@ _Sunday is a day of resting and feasting before returning to your daily labors. 
 ## [[Monday -:- Roast, Grill, Bake, or Broil]]
 * **Big Chore of the Day:** Scrub Down Bathroom Surfaces
 ### Suggested Dinners: Roast Chicken, Sausages, Hotdogs, Burgers
+
 _Needs Editing: Fried chicken is an easy indulgence that pairs well with all kinds of vegetables and yields tasty leftovers, if there's any left over! Defrost your chicken by leaving it to marinade all day while brunching with Grandma, running errands, or attending plays in the city._
 
 ## [[Tuesday -:- Tortillas and Shredded Tacos Tuesday]]
 * **Big Chore of the Day:** Tidy Up Living Room Surfaces and Shelves
 ### Suggested Dinners: Chicken Tinga, Enchiladas
+
 _Spicy and saucy shredded chicken tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. If you want to go all out you can make a chicken tinga from whole chicken and fresh ingredients, but pulling apart a store-bought rotisserie chicken and tossing it with a Frontera Barbacoa packet is almost as good! Is there a better way to celebrate Taco Tuesday?_
 
 ## [[Wednesday -:- Homemade Pizza or Hand Pies]]
 * **Big Chore of the Day:** Fix Up Floors with Vacuum and Mop
-### Suggested Dinners: Pizza, 
+### Suggested Dinners: Pizza
+
 _Pizza is a delicious treat that needs very little time and no fresh ingredients, which makes it perfect for a mid-week meal. Start the family off with some antipasti and use the extra time to prepare food for the week to come: make stock from chicken bones, form hand pies from dough and leftovers, that kind of thing. Whip up some Caesar dressing as well and serve your pizza with a great side salad and some wine._
 
 ## [[Thursday -:- Night Off with Nonna and Nonno]]
 * **Big Chore of the Day:** Fix Up the Fridge and Freezer
-### Big Chore: Kitchen Detailing
+### Suggested Dinners: Chef's Choice
+
 _Dinner with Nonna is a tradition, but if scheduling gets in the way, takeout is the way to go! Not the cheapest, not the healthiest, not even the best dinner... but certainly one of the easiest things you can do, and not a bad way to try something you're not sure you'd like. Pay the time forward by chopping some chicken into a marinade for tomorrow._
 
 ## [[Friday -:- Leftovers and Charcuterie and Cheese]]
 * **Big Chore of the Day:** Clean Up the Kitchen Appliances
+### Suggested Dinners: Cheese Plate with Smoked Sausage, Fresh Berries, and Avocado
+
 _Take the work out of the work week with an easy, attractive, and tasty Cheese and Meat board paired with fruit and wine. Serve with leftovers of all kinds, like cups soup, taco twists, pizza bites, tossed salad, or all of them, to create a "Do It Yourself" dinner that still feels indulgent for everyone. Oils, sauces, and nuts or sweets give the meal added flair, and using up leftovers is certainly encouraged!_
 
 ## [[Saturday -:- Stir Fry with Fresh Vegetables]]
 * **Big Chore of the Day:** Extra Errands and Mail Day
+### Suggested Dinners: Peanut Ding
+
 _Stir Fry is probably the most interesting way to eat a giant pile of vegetables, and one of the easiest and healthiest as well. Making a simple chicken 'Ding' of random chopped vegetables and peanuts yields an exciting dinner with tons of room for variation. Lots of leftovers too, if you're lucky. Stir Fry should be fast, but all that chopping and assembly can get labor intensive. Save time and sanity by prepping your chicken the night before._
 
 ### [[Italian Recipes]]
