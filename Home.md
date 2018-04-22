@@ -2,18 +2,6 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day and big chore, as well as undivided below.
 
-## [[Family Favorites -:- Top Ten]]
-* 1)
-* 2)
-* 3)
-* 4)
-* 5)
-* 6)
-* 7)
-* 8)
-* 9)
-* 10)
-
 ## [[Sunday -:- Cozy Comforts Stew]]
 * **Big Chore of the Day:** New Bed Sheets and Lots of Laundry
 ### Suggested Dinners: Chicken Stew, Gumbo
@@ -56,6 +44,9 @@ _Take the work out of the work week with an easy, attractive, and tasty Cheese a
 
 _Stir Fry is probably the most interesting way to eat a giant pile of vegetables, and one of the easiest and healthiest as well. Making a simple chicken 'Ding' of random chopped vegetables and peanuts yields an exciting dinner with tons of room for variation. Lots of leftovers too, if you're lucky. Stir Fry should be fast, but all that chopping and assembly can get labor intensive. Save time and sanity by prepping your chicken the night before._
 
+## [[Family Favorites -:- Top Ten]]
+* [[Cavolfiore Risotto]]
+
 ### [[Italian Recipes]]
 * [[Cavolfiore Risotto]]
 * [[Uova in Purgatorio]]
@@ -66,6 +57,17 @@ _Stir Fry is probably the most interesting way to eat a giant pile of vegetables
 * [[Sugo Amatriciana]]
 * [[Sugo Sardo]]
 * [[Sugo Estate]]
+
+### [[American Recipes]]
+* [[Matthead Pizza]]
+* [[Fathead Pizza]]
+* [[Oven Baked Bacon]]
+* [[Grilled Charburgers]]
+* [[Stove-top Smashburger]]
+* [[Turkey Meatloaf]]
+* [[American Meatballs]]
+
+### [[Mexican Recipes]]
 
 ### [[Soup and Stew Recipes]]
 * [[Chicken Chile Verde]]
@@ -83,15 +85,6 @@ _Stir Fry is probably the most interesting way to eat a giant pile of vegetables
 * [[Fluffy Almond Flour Waffles]]
 * [[Quick Coconut Flour Waffles]]
 * [[Classic Almond Flour Scones]]
-
-### [[American Recipes]]
-* [[Matthead Pizza]]
-* [[Fathead Pizza]]
-* [[Oven Baked Bacon]]
-* [[Grilled Charburgers]]
-* [[Stove-top Smashburger]]
-* [[Turkey Meatloaf]]
-* [[American Meatballs]]
 
 ### [[Other Recipes]]
 * [[ Easy Ramen ]]
