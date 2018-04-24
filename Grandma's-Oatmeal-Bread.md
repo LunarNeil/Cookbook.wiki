@@ -1,14 +1,15 @@
-_**Source:** https://cookfasteatwell.com/pressure-cooker-chicken-noodle-soup/_
+This is my mother's recipe, as passed down by her Grandmother and most likely imported from a long line of family recipes inherited from Ireland. It isn't an Oaten Quickbread like some Irish oat breads, but it also isn't anything like the 'Honey Oat' breads you find other people making. This is a light and springy oat bread that toasts well, has a wide open crumb, and plenty of nutty oat flavor without all that extra fuss.
 
-Chicken soup is one of the ultimate comfort foods, if not the actual comfort food gold medal winner. When you feel down, or sick, or tired, or cold, a cup or bowl of chicken soup is enough to pick you up again. Good thing it is so darn easy to make as well!
+From what I can tell, the biggest difference between our family recipe and most other recipes is the use of brown sugar instead of either molasses (treacle, in the UK) or honey. One other major difference is the lack of dairy, either in the form of milk or butter, and instead the use of shortening. When you bake with shortening you trade buttery flavor for stability, which helps contribute to the characteristic "light and bouncy" structure of our family bread.
 
-This recipe uses the pressure cooker for intense flavor, and it also knocks hours off the cook time. If you don't have the stock ready, don't worry: The pressure cooker can handle the stock and the soup in the same night.
+Since shortening was only invented in 1911, this means the current recipe must not be all that old. In previous generations it may have been made with butter, or perhaps lard, but shortening gives our recipe a unique characteristic.
 
-If you plan to use the remains of a rotisserie chicken to make this soup then make sure you separate out all the edible chicken from the bones before you make the stock, as anything you use for the stock will be no good for the soup. You can get a lot of meat off a "used up" rotisserie chicken, and you don't need much chicken in a chicken soup. If you've got a bunch left over though, by all means, throw it in.
+This recipe also bears the hallmarks of a functional kitchen re-work. Most oatmeal bread recipes you'll find complicate things by having them added in stages, and that just isn't necessary. Ours has the sense to add all the oatmeal ingredients together at the beginning with the boiling water, combining them in a single step.
+
+This may also hint that left-over oatmeal or oat porridge would work just fine as an oatmeal bread starter, and I am sure many industrious family cooks have made those kinds of choices as a way to use up a bit of uneaten breakfast.
 
 ## SHORTCUTS
-1. Use a saved stock to cut the cook time in half.
-1. Save the bits of a rotisserie chicken for making soup and stock out of.
+1. Some things can't be sped up!
 
 ## INGREDIENTS
 * 3 cups boiling water
@@ -18,7 +19,7 @@ If you plan to use the remains of a rotisserie chicken to make this soup then ma
 * 3 tablespoon shortening
 * 1 1/2 packets yeast
 * 5 1/2 to 6 cups flour
-* **For Serving:** minced parsley, and if you are making this non-keto, noodles cooked seperately
+* **For Serving:** room temperature butter, good peanut butter, fresh preserves
 
 ## DIRECTIONS
 
