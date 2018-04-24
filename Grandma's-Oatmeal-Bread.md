@@ -22,12 +22,12 @@ If you plan to use the remains of a rotisserie chicken to make this soup then ma
 
 ## DIRECTIONS
 
-1. In a large bowl combine oatmeal, salt, sugar and shortening. Pour boiling water over all. Cool to lukewarm.
+1. In a large bowl combine oatmeal, salt, sugar and shortening. Pour boiling water over all and stir to combine. **Set aside** until it cools to lukewarm.
 
 1. Combine yeast and 1/2 cup very warm water, around the temperature of warm bath water and not scalding.
 
-1. Add to lukewarm oatmeal mixture. Add flour, one cup at a time. This is when you may want a mixer.
+1. Add to lukewarm oatmeal mixture. Add flour, one cup at a time. You may want to use a large stand mixer to continually stir the flour into the dough.
 
-1. Let rise under cloth until doubled, and then punch down. Divide into two large loaves. Let rise again.
+1. Let rise under cloth until doubled, and then punch down. Divide into two large loaf pans. Let rise again.
 
-1. Bake at 375 for 10 minutes, then reduce to 350 for another 35 to 40 minutes. Serve.
+1. Bake at 375 for 10 minutes, then reduce to 350 for another 35 to 40 minutes. Bread can be frozen sliced and toasted from freezer for long term storage, or served warm with butter. Toasting brings out the nutty flavor of the bread, so consider using one loaf for toasting and saving and leaving another out for conventional bread usage or buttering warm.
