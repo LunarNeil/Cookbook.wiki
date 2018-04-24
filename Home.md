@@ -67,6 +67,7 @@ _Stir Fry is probably the most interesting way to eat a giant pile of vegetables
 ### [[Mexican Recipes]]
 
 ### [[Soup and Stew Recipes]]
+* [[Cajun Gumbo]]
 * [[Chicken Chile Verde]]
 * [[Pressure Cooker Chicken Stock]]
 * [[Classic Chicken Soup]]
