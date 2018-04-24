@@ -44,9 +44,6 @@ _Take the work out of the work week with an easy, attractive, and tasty Cheese a
 
 _Stir Fry is probably the most interesting way to eat a giant pile of vegetables, and one of the easiest and healthiest as well. Making a simple chicken 'Ding' of random chopped vegetables and peanuts yields an exciting dinner with tons of room for variation. Lots of leftovers too, if you're lucky. Stir Fry should be fast, but all that chopping and assembly can get labor intensive. Save time and sanity by prepping your chicken the night before._
 
-## [[Family Favorites -:- Top Ten]]
-* [[Cavolfiore Risotto]]
-
 ### [[Italian Recipes]]
 * [[Cavolfiore Risotto]]
 * [[Uova in Purgatorio]]
@@ -92,3 +89,6 @@ _Stir Fry is probably the most interesting way to eat a giant pile of vegetables
 * [[Szechuan Sauce]]
 * [[Fluffy Waffles]]
 * [[Grandma's Oatmeal Bread]]
+
+## [[Family Favorites -:- Top Ten]]
+* [[Cavolfiore Risotto]]
