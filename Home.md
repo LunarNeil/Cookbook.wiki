@@ -4,7 +4,7 @@ Here are the recipes we've tried and likes, with notes. Divided by day and big c
 
 ## [[Sunday -:- Cozy Comforts Stew]]
 * **Big Chore of the Day:** New Bed Sheets and Lots of Laundry
-### Suggested Dinners: Chicken Stew, Gumbo
+### Suggested Dinners: Chicken Stew, Gumbo, Ramen
 
 _Sunday is a day of resting and feasting before returning to your daily labors. There are so many ways to turn soup into a meal, but the classic pairing is a warming bowl and a crunchy, satisfying sandwich. The combinations are endless! Chicken Noodle and Grilled Cheese, Chili and Smashburgers, Minestrone and Chicken Caesar Salad Panini. This is even easier if the stock was prepared ahead of time and the soup assembled, cooked, and cool enough to eat by the time you're making the sandwiches. You could even make the soup ready days ahead and it'd be just as good, or better, than doing it all same day._
 
@@ -16,13 +16,13 @@ _Needs Editing: Fried chicken is an easy indulgence that pairs well with all kin
 
 ## [[Tuesday -:- Tortillas and Shredded Tacos Tuesday]]
 * **Big Chore of the Day:** Tidy Up Living Room Surfaces and Shelves
-### Suggested Dinners: Chicken Tinga, Enchiladas
+### Suggested Dinners: Chicken Tinga, Enchiladas, Quesadillas
 
 _Spicy and saucy shredded chicken tacos piled into low-carb tortillas and topped with cheese and fresh vegetables. If you want to go all out you can make a chicken tinga from whole chicken and fresh ingredients, but pulling apart a store-bought rotisserie chicken and tossing it with a Frontera Barbacoa packet is almost as good! Is there a better way to celebrate Taco Tuesday?_
 
-## [[Wednesday -:- Homemade Pizza or Hand Pies]]
+## [[Wednesday -:- Homemade Pizza or Pasta]]
 * **Big Chore of the Day:** Fix Up Floors with Vacuum and Mop
-### Suggested Dinners: Pizza
+### Suggested Dinners: Pizza, Spaghetti, Pasta al Forno
 
 _Pizza is a delicious treat that needs very little time and no fresh ingredients, which makes it perfect for a mid-week meal. Start the family off with some antipasti and use the extra time to prepare food for the week to come: make stock from chicken bones, form hand pies from dough and leftovers, that kind of thing. Whip up some Caesar dressing as well and serve your pizza with a great side salad and some wine._
 
