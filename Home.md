@@ -2,6 +2,17 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day and big chore, as well as undivided below.
 
+* Su: Risotto
+* Mo: Stew
+* Tu: Fast 1
+* We: Fast 2
+* Th: Nonni
+* Fi: Charcuterie
+* Sa: Roast
+
+* Fast = Hotdogs, Frozen Pizza, Pasta, or Casserole
+* Fresh = Tacos, Grilled Sandwiches, Quesadillas, Salads, or Stir Fry
+
 ## [[Sunday -:- Cozy Comforts Stew]]
 * **Big Chore of the Day:** New Bed Sheets and Lots of Laundry
 ### Suggested Dinners: Chicken Stew, Gumbo, Ramen
