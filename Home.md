@@ -2,9 +2,6 @@ Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day and big chore, as well as undivided below.
 
-* Fast = Hotdogs, Frozen Pizza, Pasta, or Casserole
-* Fresh = Tacos, Grilled Sandwiches, Quesadillas, Salads, or Stir Fry
-
 ## [[Sunday -:- Soup and Sandwiches]]
 * **Big Chore of the Day:** New Bed Sheets and Lots of Laundry
 ### Suggested Dinners: Bread and Sandwiches with Chicken Stew, Vegetable Soup, Gumbo, or Ramen
