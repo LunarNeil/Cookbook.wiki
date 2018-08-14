@@ -44,6 +44,33 @@ _Leftovers on the "Last Day" of the week lets you use up all the little bits you
 
 _This is the day you've all been waiting for... or at least that Daddy has been waiting for. Something meaty cooked on the grill, or more likely, roasted or broiled in an oven, fried up on top, or sizzled on a skillet. This can be sausages, or meatloaf, or burgers, or whole chickens. The meat (and potatoes) of this meal can get used several times throughout the week in various forms. Chicken not eaten gets used in soups. Burgers get crumbled up in casseroles. Sausages get served after Risotto or in Pasta. But even if it's not that fancy, it's a night to enjoy something hearty with the people you love._
 
+## [[Dinner Roundup]]
+3 loaves of bread
+6 days of side salads and vegetables
+1 cup cream
+4 tbsp of Butter
+1/2 pound of soup pasta
+1 pound of dinner pasta
+1.5 cups of Risotto Rice
+16 oz parmesean 
+8 sausages 
+2 pizzas
+1 package of sliced turkey
+1 package of sliced cheese
+3 lb of chicken (2 for soup, 1 for after risotto)
+1 big can of pilate
+3 quart of chicken stock (10-12 cups)
+4 carrots
+3 celery stalks
+4 onions
+2 zucchini
+1 cup of white wine
+mayo
+olive oil
+salt
+pepper
+spices
+
 ### [[Italian Recipes]]
 * [[Eggless Carbonara]]
 * [[Cavolfiore Risotto]]
