@@ -26,7 +26,7 @@ _Pasta is the heart of Italian 'Cucina Povera' cuisine. Cheap, easy, and infinit
 
 _Celebrate family with an even simpler dinner than usual! Take the anxiety out of hosting by choosing 'shared table' dinner choices, big portions, and simple assembly. Tacos using prepared meat and roughly chopped vegetables, or beans and rice out of a steaming hot pot, or just a pair of frozen pizzas are all good options. It might be hard to guess what Nonna might like, but the real focus should be on sharing a meal with family!_
 
-## [[Thursday -:- Dinner with the Nonni]]
+## [[Thursday -:- Dine Out]]
 * **Big Chore of the Day:** Fix Up the Fridge and Freezer
 ### Suggested Dinners: Chef's Choice (probably Fish)
 
