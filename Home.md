@@ -32,17 +32,17 @@ _Risotto is famous for being fussy and refined, but at the heart it is a simple 
 
 _Dinner with the Nonni is a tradition, but if scheduling gets in the way there's always something simple to get on the table. Before turning to take-out there always is the option of eating your leftovers tonight, instead of Friday._
 
-## [[Saturday -:- Roast, Grill, Bake, or Broil]]
+## [[Friday -:- Roast, Grill, Bake, or Broil]]
 * **Big Chore of the Day:** Extra Errands and Mail Day
 ### Suggested Dinners: Roast Chicken, Sausages, Hotdogs, Burgers
 
 _This is the day you've all been waiting for... or at least that Daddy has been waiting for. Something meaty cooked on the grill, or more likely, roasted or broiled in an oven, fried up on top, or sizzled on a skillet. This can be sausages, or meatloaf, or burgers, or whole chickens. The meat (and potatoes) of this meal can get used several times throughout the week in various forms. Chicken not eaten gets used in soups. Burgers get crumbled up in casseroles. Sausages get served after Risotto or in Pasta. But even if it's not that fancy, it's a night to enjoy something hearty with the people you love._
 
-## [[Friday -:- Leftovers Night]]
+## [[Saturday -:- Leftovers Night]]
 * **Big Chore of the Day:** Clean Up the Kitchen Appliances
 ### Suggested Dinners: Stir Fry, Tapas, or Charcuterie Plate
 
-_Leftovers on the "Last Day" of the week lets you use up all the little bits you've saved before buying filling up the larder for the next week. You can even dress it up with a bit of style. Serve cups of soup with a cheese plate and charcuterie, toast some tapas using leftover sauces and meats, stir fry vegetables and rice, or toss taco bits into a salad. Little bits of this and that creates a "Do It Yourself" dinner that still feels indulgent for everyone. Fruit, nuts, sauces, and fun drinks are very encouraged!_
+_Saturdays tend to be boisterous days that defy scheduling, which makes a leftover night ideal. You can even dress it up with a bit of style! Serve cups of soup with a cheese plate and charcuterie. Toast some tapas using leftover sauces and meats. Bake old pasta with a layer of cheese for pasta al forno. Little bits of this and that creates a "Do It Yourself" dinner that still feels indulgent for everyone. Fruit, nuts, sauces, and fun drinks are very encouraged!_
 
 ## [[Dinner Roundup]]
 * 3 loaves of bread
