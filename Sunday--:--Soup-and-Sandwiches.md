@@ -5,6 +5,3 @@
 * [[Roasted Cauliflower Soup]]
 * [[Rooster Stew]]
 * [[Vegetable Stew]]
-* [[Smoky Chicken Tinga]]
-* [[Salsa Verde]]
-* [[Salsa Roja]]
