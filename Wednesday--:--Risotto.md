@@ -1,7 +1,7 @@
 _**Source:** https://www.seriouseats.com/recipes/2011/10/how-to-make-perfect-risotto-recipe.html_
 
 ## ALTERNATIVES
-[[Want something different? Try these risotto variations!]]
+-[[Want something different? Try these risotto variations!]]
 
 ## SHORTCUTS
 1. You can skip the whip and just pour cream or milk onto the risotto to thin it as desired.
