@@ -5,3 +5,6 @@
 * [[Roasted Cauliflower Soup]]
 * [[Rooster Stew]]
 * [[Vegetable Stew]]
+* [[Lentil Soup]]
+* [[Irish Potato Soup]]
+* [[White Chili with Chicken]]
