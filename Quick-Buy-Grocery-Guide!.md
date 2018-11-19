@@ -8,6 +8,9 @@ Below is a list of essential supplies and household items that you should always
 * Bottled Water
 * Milk
 * Cereal
+* Coffee
+* Cream
+* Chocolate
 * Bread, Wraps, or Tortillas
 * Canned Tomatoes
 * Onions
