@@ -33,7 +33,6 @@ Below is a list of essential supplies and household items that you should always
 * Frontera Taco Sauces
 * Refried Beans
 * Enchilada Sauce
-* Ground Chicken
 
 ### Handy Household Items
 * Kitty Litter
