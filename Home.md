@@ -1,4 +1,4 @@
-[[Quick-Buy Grocery Guide!]]
+Click here: [[Quick-Buy Grocery Guide!]]
 
 Welcome to the New _**Keto**_ Cookbook wiki!
 
