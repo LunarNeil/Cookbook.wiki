@@ -1,3 +1,5 @@
+[[Quick-Buy Grocery Guide!]]
+
 Welcome to the New _**Keto**_ Cookbook wiki!
 
 Here are the recipes we've tried and likes, with notes. Divided by day and big chore, as well as undivided below.
