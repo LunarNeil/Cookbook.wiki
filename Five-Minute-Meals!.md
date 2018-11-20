@@ -4,8 +4,15 @@ Maybe these meals aren't done in five minutes, but they'll only take 5 minutes t
 
 Keep these essentials on hand: [[Quick-Buy Grocery Guide!]]
 
+### Charcuterie and Cheese Plate
+* Meats, any kind
+* Cheeses, any kind
+* Nuts, Fruits, Olives, etc
+* Crusty Bread
+This is a great dinner that doubles as an emergency meal if you have a bunch of pre-cooked stuff ready to hit the cheeseboard and get nibbled on. If you already have some smoked sausages or smoked salmon and cheese of any kind in the fridge, you're golden.
+
 ### Risotto
-* Aborio or Carnaroli Rice
+* Arborio or Carnaroli Rice
 * Chicken Broth
 * Butter, Olive Oil
 * Onion
@@ -29,9 +36,8 @@ Classic "Pasta the way Nora likes it" is a great choice for a last minute meal. 
 * Taco Fillings, like meats, cheeses, and beans
 If you have a bunch of tortillas of various shapes and sizes and enough cheese to stuff a few tacos then a plate of enchiladas can save dinner in a pinch. Just stuff them with a mix made from whatever you have, such as potatoes, chicken, beans, rice, and vegetables, and then cover with extra cheese and a good covering of enchilada sauce. Bake them in the oven and when you pull them out they'll be a delicious gooey mess.
 
-### Charcuterie and Cheese Plate
-* Meats, any kind
-* Cheeses, any kind
-* Nuts, Fruits, Olives, etc
-* Crusty Bread
-This is a great dinner that doubles as an emergency meal if you have a bunch of pre-cooked stuff ready to hit the cheeseboard and get nibbled on. If you already have some smoked sausages and cheeses in the fridge, you're golden.
+### Pasta al Forno
+* Pasta, any type, but ideally chunky tubes
+* Leftover pasta sauce
+* Cheeses
+One of the best reasons to make and save pasta sauce, to be sure. Prep these ahead of time by soaking the pasta, mixing it with a little bit of the pasta sauce, and then putting down layers of pasta, layers of sauce, and layers of cheese into a casserole dish. Takes a long time to cook, but only minutes to prep, and you can freeze them for days before using.
