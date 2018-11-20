@@ -4,6 +4,8 @@ Fear not!
 
 Below is a list of essential supplies and household items that you should always have, or can always use. When someone makes a surprise stop by a store and wants to know if there's anything they can pick you up, take a glance down this list!
 
+Check some quick recipes if you want just the minimums to get by: [[Five Minute Meals!]]
+
 ### Everyday Essentials
 * Bottled Water
 * Milk
