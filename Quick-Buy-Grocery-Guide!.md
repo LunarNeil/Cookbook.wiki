@@ -7,13 +7,17 @@ Below is a list of essential supplies and household items that you should always
 Check some quick recipes if you want just the minimums to get by: [[Five Minute Meals!]]
 
 ### Everyday Essentials
-* Bottled Water
 * Milk
 * Cereal
 * Coffee
 * Cream
 * Chocolate
 * Bread, Wraps, or Tortillas
+
+### Go-to Groceries
+* Bottled Water
+* Deli Meats
+* Frozen Peas
 * Canned Tomatoes
 * Onions
 * Risotto Rice
@@ -26,15 +30,17 @@ Check some quick recipes if you want just the minimums to get by: [[Five Minute 
 * Butter
 * Mayo
 * Sliced or Shredded Cheese
+* Refried Beans
+* Lentils
+* Potatoes for Roasting
 
 ### Emergency Meal Starters
-* Sliced Deli Meats
-* Frozen Chicken
 * Hot Dogs or Sausages
+* Frozen Chicken
 * Better Than Bouillon Soup Base
 * Frontera Taco Sauces
-* Refried Beans
 * Enchilada Sauce
+* Jarred Marsala Sauce
 
 ### Handy Household Items
 * Kitty Litter
