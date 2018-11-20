@@ -2,6 +2,8 @@ Check this list next time you find yourself thinking "oh no, what's for dinner?"
 
 Maybe these meals aren't done in five minutes, but they'll only take 5 minutes to plan, and this is a great place to put all those clever little meals that you think up and then promptly forget.
 
+Keep these essentials on hand: [[Quick-Buy Grocery Guide!]]
+
 ### Risotto
 * Aborio or Carnaroli Rice
 * Chicken Broth
