@@ -122,6 +122,7 @@ _Saturdays tend to be boisterous days that defy scheduling, which makes a leftov
 * [[Szechuan Sauce]]
 * [[Fluffy Waffles]]
 * [[Grandma's Oatmeal Bread]]
+* [[Stovetop Kettle Corn]]
 
 ## [[Family Favorites -:- Top Ten]]
 * [[Cavolfiore Risotto]]
